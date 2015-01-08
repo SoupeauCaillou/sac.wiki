@@ -9,7 +9,7 @@ mkdir mygame && cd mygame
 git clone --recursive https://github.com/SoupeauCaillou/sac.git
 ```
 
-* Create minimum CMakeList.txt file
+* Create minimum CMakeLists.txt file
 
 ```cmake
 cmake_minimum_required(VERSION 2.8)
